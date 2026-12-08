@@ -95,6 +95,7 @@ Framework PRs merge to `dev`. Managed projects merge to `main`. See `docs/releas
 | Hooks | `.claude/hooks/` | 55 shell scripts that mechanically enforce SDLC rules (ticket-first, merge gates, red-CI block, commit and PR-title format, secrets scanning, leak protection and more) |
 | Rules | `.claude/rules/` | 22 modular rule files (AgDR triggers, agent role selection, build-handbook discovery, code standards, evidence grounding, git conventions, glossary lookup, isolated builds, leak protection, loop mode, parallel work, plan mode, PR quality, PR workflow, reconcile before build, reporting style, right-size ceremony, role triggers, skill first, ticket vocabulary, workflow gates, writing standard) |
 | Handbooks | `handbooks/` | Adopter coding standards that Rex reads during code review. See [`handbooks/README.md`](handbooks/README.md) |
+| Topologies | `topologies/` | Harness templates per service shape. See [`topologies/README.md`](topologies/README.md) |
 | Agents | `.claude/agents/` | 23 sub-agents (AgDR-0050, AgDR-0054, AgDR-0078, AgDR-0105) |
 | Skills | `.claude/skills/` | 69 slash commands — see the full list below |
 | Settings | `.claude/settings.json` | Wires hooks to `PreToolUse`, `PostToolUse`, and `SessionStart` events |
