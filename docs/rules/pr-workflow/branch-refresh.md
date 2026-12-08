@@ -1,6 +1,6 @@
 # PR Workflow — Branch refresh and carry-over
 
-Read this when a PR is behind its base branch, or after a base-branch refresh. The hard stops are in [`../pr-workflow.md`](../pr-workflow.md).
+Read this when a PR is behind its base branch, or after a base-branch refresh. The hard stops are in [`.claude/rules/pr-workflow.md`](../../../.claude/rules/pr-workflow.md).
 
 ## The PR must be up to date with its base branch (me2resh/apexyard#1386)
 
@@ -94,6 +94,8 @@ gate's marker and SHA checks stay unchanged. The stop happens inside
 `/approve-merge`, before the merge command runs.
 
 ## CEO approval across a verified merge chain
+
+The "one authorization moment" rule (explicit per-PR approval; `/approve-merge` writes the CEO marker and merges in one turn) is in the core file, [`.claude/rules/pr-workflow.md`](../../../.claude/rules/pr-workflow.md) § "Plan-level "go" is NOT merge approval".
 
 **CEO-decided exception to "one authorization moment" (AgDR-0178, amended by [AgDR-0232](../../../docs/agdr/AgDR-0232-carry-approvals-across-base-merge-chains.md)).**
 The CEO extended this rule on 2026-10-12.

@@ -1,6 +1,6 @@
 # PR Workflow — Merge gates and review markers
 
-Read this when a merge gate refuses, or when you handle review markers. The hard stops are in [`../pr-workflow.md`](../pr-workflow.md).
+Read this when a merge gate refuses, or when you handle review markers. The hard stops are in [`.claude/rules/pr-workflow.md`](../../../.claude/rules/pr-workflow.md).
 
 This rule (and the rest of this file) uses "CEO" as the default human-approver display title — override the printed word via `.claude/project-config.json` → `review_markers.human_approver_title` (default unchanged); the marker filename, structured fields, and gate logic are the same regardless (me2resh/apexyard#957).
 
@@ -64,7 +64,7 @@ This fails closed: a gate-invisible marker cannot cause an unreviewed merge, onl
 a blocked one. The cost is the second-order effect. `ls .claude/session/reviews/`
 shows a file that reads like a valid approval, so the mismatch only surfaces at
 the merge attempt — and the obvious repair in that moment, moving the file into
-place, is exactly the marker forging the section above forbids. An orchestrator
+place, is exactly the marker forging that "Build agents cannot self-review" in the core file ([`.claude/rules/pr-workflow.md`](../../../.claude/rules/pr-workflow.md)) forbids. An orchestrator
 that has blocked itself on a path typo, and knows the review genuinely passed, is
 one rationalisation away from writing a gate signal by hand. The clean recovery
 is the unobvious one: **delete the file and re-run a real review.**
@@ -99,7 +99,7 @@ content is genuine and often excellent, so nothing looks wrong until
 `/code-review`, which runs the bundled skill again, which writes no marker
 again. Left there, the only ways forward are merging outside the gate or forging
 the marker — the exact pressure [#1144](#never-put-a-marker-path-in-a-reviewers-spawn-prompt-me2reshapexyard1144)
-and "Build agents cannot self-review" above exist to prevent.
+and "Build agents cannot self-review" in the core file ([`.claude/rules/pr-workflow.md`](../../../.claude/rules/pr-workflow.md)) exist to prevent.
 
 **Two signs identify it.** The run reports "Running in the background", and no
 review appears on the PR.

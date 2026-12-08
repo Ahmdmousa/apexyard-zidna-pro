@@ -1,6 +1,6 @@
 # PR Workflow — CI details
 
-Read this when a CI tier, the CI wait order, or cache lifetime matters. The hard stops are in [`../pr-workflow.md`](../pr-workflow.md).
+Read this when a CI tier, the CI wait order, or cache lifetime matters. The hard stops are in [`.claude/rules/pr-workflow.md`](../../../.claude/rules/pr-workflow.md).
 
 ## Framework CI tiers (#1690, #1814)
 
