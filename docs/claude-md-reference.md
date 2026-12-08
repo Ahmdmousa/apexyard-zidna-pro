@@ -60,6 +60,7 @@ When a role activates:
 Print a single-line marker on activate, hand off, or exit (e.g. `▸ Activating Salim (QA Engineer) for #42 (trigger: ticket labeled qa)`).
 
 ## Workflow diagram
+
 Full process: `workflows/sdlc.md`
 
 ```
