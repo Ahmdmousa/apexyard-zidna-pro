@@ -62,7 +62,7 @@ Before each spawn or resume, follow `docs/skills/code-review-depth.md`. Run the 
 
 Do not spawn Rex after a base-branch refresh before you run the carry-over check.
 The check is `rex_approval_carries_over` in `.claude/hooks/_lib-merge-behind.sh`.
-`docs/rules/pr-workflow/branch-refresh.md` § "Carry-over check after a refresh" gives the command and what the check accepts.
+`docs/rules/pr-workflow/branch-refresh.md` § "Carry-over check after a refresh" gives the command and what it accepts.
 
 - `true`: do not spawn Rex. The merge gate accepts the existing Rex marker at the new HEAD.
 - `false` or `unknown`: spawn Rex for a delta re-review of the new merge commit.
