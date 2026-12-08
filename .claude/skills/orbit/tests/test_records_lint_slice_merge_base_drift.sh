@@ -30,7 +30,7 @@ echo "PASS (a) ancestor R with no record change: exit 0 and NOTE"
 # Fail-before: pin the pre-change lint (this PR's dev merge-base), not
 # upstream/dev — after merge those refs hold the fixed lint (Tariq #1802).
 lint_path=".claude/skills/orbit/lib/slice-pr-lint.sh"
-PRE_FIX_SHA="a791285d974de04359d8b0d1494878651231debc"
+PRE_FIX_SHA="37f5689122602a8b763ec3e6218376eaa191d731"
 unfixed_lib=$(mktemp)
 if ! git -C "$real_root" show "${PRE_FIX_SHA}:${lint_path}" > "$unfixed_lib" 2>/dev/null \
   || [ ! -s "$unfixed_lib" ]; then
