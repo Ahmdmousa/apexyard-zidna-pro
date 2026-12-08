@@ -166,7 +166,7 @@ evidence the PR is up to date.
       1. Update the branch: gh pr update-branch <pr> --repo <owner/repo>
       2. Wait for green CI on the updated branch.
       3. Run the carry-over check first (rex_approval_carries_over, see
-         .claude/rules/pr-workflow.md "Carry-over check after a refresh").
+         docs/rules/pr-workflow/branch-refresh.md "Carry-over check after a refresh").
          On true, the merge gate carries the existing Rex approval over
          (forge-verified two-parent merge whose tree matches an isolated
          `git merge-tree --write-tree` of the parents, me2resh/apexyard#1437,
