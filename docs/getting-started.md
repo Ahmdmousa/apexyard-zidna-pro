@@ -443,7 +443,7 @@ Edit files in `workflows/` to match your team's process. For example, if you don
 
 ### Adding a Template
 
-Drop new markdown templates in `templates/` and reference them in `CLAUDE.md`.
+Drop new markdown templates in `templates/` and add them to the templates table in `docs/claude-md-reference.md`.
 
 ---
 
